@@ -1,4 +1,3 @@
-
 const header = document.querySelector("header");
 const fixedHeader = document.querySelector(".fixed-header");
 const main = document.querySelector("main");

@@ -1,5 +1,5 @@
 # www.jemimaabu.com
-Design for my new portfolio website
+Personal portfolio website of Jemima Abu, a self-taught web developer, Certified Professional in Web Accessibility (CPWA), Google Developer Expert and Microsoft MVP.
 
 --- 
 

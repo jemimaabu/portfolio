@@ -72,6 +72,35 @@ details .text:first-of-type {
   padding-top: 0;
 }
 
+.certification {
+  display: grid;
+  grid-template-columns: 120px 1fr;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.certification-badge {
+  display: block;
+  width: 120px;
+  height: 120px;
+  object-fit: contain;
+}
+
+.certification-details {
+  grid-column: 2;
+}
+
+@media screen and (max-width: 500px) {
+  .certification {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .certification-details {
+    grid-column: 1;
+  }
+}
+
 .text-header {
   font-size: 1.25rem;
   font-weight: 400;
